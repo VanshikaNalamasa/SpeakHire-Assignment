@@ -1,0 +1,152 @@
+/* StudentProfileCard.css */
+
+.student-profile-card {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: #ffffff;
+  border-radius: 16px;
+  border: 1px solid #e4e9f0;
+  padding: 24px;
+  max-width: 420px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* --- Dev switcher (strip from production) --- */
+.dev-switcher {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding: 8px 12px;
+  background: #f0f4ff;
+  border-radius: 8px;
+  border: 1px dashed #b0c0e8;
+  flex-wrap: wrap;
+}
+
+.dev-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #5a78c0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-right: 4px;
+}
+
+.dev-btn {
+  font-size: 0.72rem;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid #b0c0e8;
+  background: #fff;
+  color: #4a6ab8;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.15s, color 0.15s;
+  text-transform: capitalize;
+}
+
+.dev-btn:hover {
+  background: #dce8ff;
+}
+
+.dev-btn--active {
+  background: #2d6cdf;
+  color: #fff;
+  border-color: #2d6cdf;
+}
+
+/* --- Profile header --- */
+.profile-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.profile-avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #1a4fc4, #4a8cf8);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  letter-spacing: 0.05em;
+}
+
+.profile-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #0f1c2e;
+  margin: 0;
+}
+
+.profile-program {
+  font-size: 0.78rem;
+  color: #7a8ba0;
+  margin: 0 0 6px 0;
+}
+
+/* --- Attendance detail row --- */
+.attendance-detail {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: #f7f9fc;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  border: 1px solid #eaeef3;
+}
+
+.detail-label {
+  font-size: 0.8rem;
+  color: #7a8ba0;
+  font-weight: 500;
+}
+
+.detail-value {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #1a2332;
+}
+
+/* --- Skills --- */
+.skills-section {
+  margin-bottom: 4px;
+}
+
+.section-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #7a8ba0;
+  margin: 0 0 10px 0;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-chip {
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 14px;
+  background: #eef2fb;
+  color: #2d5cbf;
+  border: 1px solid #d0dcf5;
+}

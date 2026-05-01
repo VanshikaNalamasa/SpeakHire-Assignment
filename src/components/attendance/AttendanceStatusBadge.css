@@ -1,0 +1,54 @@
+/* AttendanceStatusBadge.css */
+
+.attendance-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1.5px solid transparent;
+  transition: box-shadow 0.2s ease;
+}
+
+.attendance-badge:hover {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* On Track — green */
+.badge--on-track {
+  background-color: #e6f9f0;
+  color: #1a7f4e;
+  border-color: #a8e6c8;
+}
+
+/* At Risk — amber */
+.badge--at-risk {
+  background-color: #fff8e6;
+  color: #9a6700;
+  border-color: #f5d07a;
+}
+
+/* Access Restricted — red */
+.badge--restricted {
+  background-color: #fff0f0;
+  color: #c0392b;
+  border-color: #f5a8a8;
+}
+
+.badge-icon {
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.badge-label {
+  font-weight: 700;
+}
+
+.badge-percent {
+  font-weight: 400;
+  opacity: 0.75;
+  font-size: 0.74rem;
+}

@@ -1,0 +1,122 @@
+/* ConnectedChampions.css */
+
+.connected-champions {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e8ecf0;
+  padding: 20px 24px;
+  margin-top: 20px;
+}
+
+.connected-champions--locked {
+  background: #fafafa;
+  border-color: #f0d0d0;
+}
+
+.champions-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #1a2332;
+  margin: 0 0 16px 0;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+  font-size: 0.78rem;
+  color: #7a8ba0;
+}
+
+/* --- Lock state --- */
+.lock-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.lock-icon {
+  font-size: 2rem;
+  filter: grayscale(20%);
+}
+
+.lock-message {
+  font-size: 0.92rem;
+  color: #c0392b;
+  font-weight: 500;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.lock-message strong {
+  font-weight: 700;
+}
+
+.lock-sub {
+  font-size: 0.78rem;
+  color: #8a9bb0;
+  margin: 0;
+}
+
+/* --- Unlocked list --- */
+.champions-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.champion-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #f7f9fc;
+  border: 1px solid #eaeef3;
+  transition: background 0.15s ease;
+}
+
+.champion-card:hover {
+  background: #edf2f8;
+}
+
+.champion-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2d6cdf, #5b9bf8);
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.champion-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.champion-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a2332;
+}
+
+.champion-role {
+  font-size: 0.76rem;
+  color: #7a8ba0;
+}
+
+.no-champions {
+  font-size: 0.85rem;
+  color: #9aabb8;
+  text-align: center;
+  padding: 20px 0;
+  margin: 0;
+}
